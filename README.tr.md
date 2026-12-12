@@ -13,6 +13,8 @@ esp_tr_vr_add_command(vr, 3, "sola dön");
 
 ![Breadboard üzerinde ESP32-S3, INMP441 mikrofon ve dört LED](docs/images/breadboard.jpg)
 
+▶️ **[Demo videosunu YouTube'da izleyin](https://youtube.com/shorts/Ige_jD_4JKA)**
+
 ## Özellikler
 
 - **Tamamen çevrimdışı:** ses çipin dışına çıkmaz.

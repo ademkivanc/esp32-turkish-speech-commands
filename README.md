@@ -13,6 +13,8 @@ esp_tr_vr_add_command(vr, 3, "sola dön");        // "turn left"
 
 ![ESP32-S3, INMP441 microphone and four LEDs on a breadboard](docs/images/breadboard.jpg)
 
+▶️ **[Watch the demo on YouTube](https://youtube.com/shorts/Ige_jD_4JKA)**
+
 ## Features
 
 - **Fully offline:** audio never leaves the chip.
