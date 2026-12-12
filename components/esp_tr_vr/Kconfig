@@ -1,0 +1,34 @@
+menu "ESP Turkish Voice Recognition (esp_tr_vr)"
+
+    config TR_VR_CONFIDENCE_THRESHOLD
+        int "Default confidence threshold (percent, 10-99)"
+        range 10 99
+        default 40
+        help
+            Minimum CTC match confidence (in percent) required to emit a command.
+
+    config TR_VR_COOLDOWN_MS
+        int "Cooldown duration after trigger (ms)"
+        range 200 5000
+        default 1000
+        help
+            Minimum time in milliseconds before the next command can trigger.
+
+    config TR_VR_VAD_THRESHOLD
+        int "VAD RMS energy threshold (int16 scale)"
+        range 50 3000
+        default 460
+        help
+            Base RMS energy threshold (16-bit PCM scale) to trigger Voice Activity Detection.
+
+    config TR_VR_AUDIO_TASK_CORE
+        int "FreeRTOS core for I2S audio capture (0 or 1)"
+        range 0 1
+        default 0
+
+    config TR_VR_INFER_TASK_CORE
+        int "FreeRTOS core for Fbank + ESP-DL inference (0 or 1)"
+        range 0 1
+        default 1
+
+endmenu

@@ -1,0 +1,39 @@
+menu "Dynamic Commands Demo Configuration"
+
+    menu "INMP441 I2S Microphone Pins"
+        config DEMO_I2S_BCK_GPIO
+            int "I2S SCK / BCK GPIO"
+            default 15
+
+        config DEMO_I2S_WS_GPIO
+            int "I2S WS / LRCK GPIO"
+            default 16
+
+        config DEMO_I2S_DIN_GPIO
+            int "I2S SD / DIN GPIO"
+            default 17
+
+        config DEMO_I2S_CHANNEL_LEFT
+            bool "INMP441 L/R pin tied to GND (Left channel)"
+            default y
+    endmenu
+
+    menu "LED GPIO Pins"
+        config DEMO_LED_KIRMIZI_GPIO
+            int "Red (Kırmızı) LED GPIO"
+            default 4
+
+        config DEMO_LED_YESIL_GPIO
+            int "Green (Yeşil) LED GPIO"
+            default 5
+
+        config DEMO_LED_MAVI_GPIO
+            int "Blue (Mavi) LED GPIO"
+            default 6
+
+        config DEMO_LED_SARI_GPIO
+            int "Yellow (Sarı) LED GPIO"
+            default 7
+    endmenu
+
+endmenu

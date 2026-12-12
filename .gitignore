@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datasets and personal voice recordings are never published
+dataset/
+*.wav
+*.pcm
+
+# Models: only the released weights are tracked
+models/*
+!models/README.md
+!models/LICENSE
+!models/turkish_ctc.espdl
+!models/turkish_ctc.onnx
+!models/turkish_ctc.pt
+
+# ESP-IDF & PlatformIO (dependencies.lock is tracked for reproducible builds)
+build/
+.pio/
+sdkconfig
+sdkconfig.old
+sdkconfig.esp32s3
+managed_components/
+
+# OS / editor
+.DS_Store
+.vscode/
+.claude/
+
+# Local backup
+_archive_v1/

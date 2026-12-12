@@ -1,0 +1,11 @@
+version: "0.1.0"
+description: "ESP-SR independent Turkish voice command recognition component powered by ESP-DL"
+url: "https://github.com/ademkivanc/esp32-turkish-speech-commands"
+repository: "https://github.com/ademkivanc/esp32-turkish-speech-commands.git"
+license: "Apache-2.0"
+targets:
+  - esp32s3
+dependencies:
+  idf: ">=5.1.0"
+  espressif/esp-dl: "^3.0.0"
+  espressif/esp-dsp: "^1.4.0"

@@ -1,0 +1,10 @@
+The model weights in this repository (models/*.espdl, *.onnx, *.pt and the copies under
+sample/*/main/models/) are licensed under:
+
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Attribution: ademkivanc, https://github.com/ademkivanc/esp32-turkish-speech-commands
+
+The source code is licensed separately under the Apache License 2.0 (see ../LICENSE and ../NOTICE).
+See README.md in this directory for the training data sources and their licenses.
